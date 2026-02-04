@@ -1,0 +1,7 @@
+{
+  "name": "App Audit permit",
+  "description": "เเอพพลิเคชั่นใช้ตรวจสอบเอกสาร work permit",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
